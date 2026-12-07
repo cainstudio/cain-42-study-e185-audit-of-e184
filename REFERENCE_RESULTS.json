@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e185-audit-of-e184-2026-11-24",
+   "seal": "OMEGA-000000135",
+   "listing": "MANIFEST.json",
+   "files_verified": 3,
+   "verifier": "verify_e185_offline.py",
+   "tail": "E185: 14/14 checks OK",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  }
+ ]
+}
